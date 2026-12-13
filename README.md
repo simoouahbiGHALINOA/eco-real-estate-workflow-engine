@@ -75,13 +75,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🏗️ 🔨 🔁 ⚙️ 🧰 🥦 🦩 Real Estate Workflow Engine
+## 🏗️ Real Estate Workflow Engine
 
-**About:** JavaScript workflow engine for real-estate inspections, approvals and work orders.
+**About 🔨:** JavaScript workflow engine for real-estate inspections, 🔁 approvals and work orders. | ECO-SYS
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-real-estate-workflow-engine/](https://simoouahbighalinoa.github.io/eco-real-estate-workflow-engine/)
+⚙️ **Website:** [https://simoouahbighalinoa.github.io/eco-real-estate-workflow-engine/](https://simoouahbighalinoa.github.io/eco-real-estate-workflow-engine/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🥦
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🦩 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
